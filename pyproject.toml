@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "panthera-auditor"
+version = "1.0.0"
+description = "AI Agent & Host Runtime Topology Mapper, Non-Destructive Two-Account Canary Scanner, W3C CSP Level 3 Sandbox Evaluator, Credential-Safe HAR/JSONL Sanitizer, and OASIS SARIF 2.1.0 Baseline Gate"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Apache-2.0" }
+authors = [
+  { name = "Jacob Dishongh" }
+]
+dependencies = []
+
+[project.scripts]
+panthera-audit = "panthera_auditor.trace_sanitizer:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["*"]
