@@ -19,4 +19,4 @@ panthera-audit = "panthera_auditor.trace_sanitizer:main"
 
 [tool.setuptools.packages.find]
 where = ["."]
-include = ["*"]
+include = ["panthera_auditor*"]
